@@ -54,7 +54,7 @@ export const EXPERIENCE = [
     {
         company: "Lingaasys Technologies",
         role: "Product Engineer Intern",
-        duration: "Current",
+        duration: "18th September 2026 - 30th November 2026",
         description: "Contributing to a database migration platform for Oracle-to-PostgreSQL data transfer. Working with Apache SeaTunnel and Google Data Validation Tool (DVT), while exploring database internals, Debezium change data capture, and PostgreSQL write-ahead logging (WAL).",
         links: [],
         tech: ["Oracle", "PostgreSQL", "Apache SeaTunnel", "Google DVT", "Debezium", "WAL"]
