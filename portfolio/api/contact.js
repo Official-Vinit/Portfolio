@@ -79,6 +79,10 @@ export default async function handler(req, res) {
       .json({ message: "Name, email, and message are required." });
   }
 
+  if (trimmed.name.length > 120 || trimmed.email.length > 254 || trimmed.subject.length > 160 || trimmed.message.length > 10000) {
+    return res.status(400).json({ message: "Please shorten one or more fields and try again." });
+  }
+
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed.email)) {
     return res.status(400).json({ message: "Please enter a valid email address." });
   }

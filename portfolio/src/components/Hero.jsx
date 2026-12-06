@@ -46,7 +46,7 @@ const Hero = () => {
                         </div>
                         <p className="text-slate-200 font-medium">{PROFILE.education.degree}</p>
                         <p className="text-sm text-slate-500 mt-1">
-                            {PROFILE.education.college} • CGPA {PROFILE.education.cgpa} • {PROFILE.education.year}
+                            {PROFILE.education.college} • CGPA {PROFILE.education.cgpa}
                         </p>
                         <p className="text-sm text-slate-500 mt-1">{PROFILE.education.additional}</p>
                     </div>

@@ -56,6 +56,10 @@ app.post("/api/contact", async (req, res) => {
     return res.status(400).json({ message: "Name, email, and message are required." });
   }
 
+  if (trimmed.name.length > 120 || trimmed.email.length > 254 || trimmed.subject.length > 160 || trimmed.message.length > 10000) {
+    return res.status(400).json({ message: "Please shorten one or more fields and try again." });
+  }
+
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed.email)) {
     return res.status(400).json({ message: "Please enter a valid email address." });
   }
@@ -103,6 +107,11 @@ app.post("/api/contact", async (req, res) => {
     console.error("Contact email failed:", error);
     return res.status(500).json({ message: "Unable to send message right now." });
   }
+});
+
+app.all("/api/contact", (req, res) => {
+  res.setHeader("Allow", "POST");
+  return res.status(405).json({ message: "Method not allowed." });
 });
 
 const distPath = path.join(__dirname, "..", "dist");

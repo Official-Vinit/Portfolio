@@ -10,8 +10,15 @@ const Navbar = () => {
         const handleScroll = () => {
             setScrolled(window.scrollY > 50);
         };
+        const handleKeyDown = (event) => {
+            if (event.key === "Escape") setIsOpen(false);
+        };
         window.addEventListener("scroll", handleScroll);
-        return () => window.removeEventListener("scroll", handleScroll);
+        window.addEventListener("keydown", handleKeyDown);
+        return () => {
+            window.removeEventListener("scroll", handleScroll);
+            window.removeEventListener("keydown", handleKeyDown);
+        };
     }, []);
 
     const navLinks = [
@@ -55,7 +62,11 @@ const Navbar = () => {
                     {/* Mobile Toggle */}
                     <button
                         className="md:hidden text-slate-300 hover:text-white"
+                        type="button"
                         onClick={() => setIsOpen(!isOpen)}
+                        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+                        aria-expanded={isOpen}
+                        aria-controls="mobile-navigation"
                     >
                         {isOpen ? <X size={28} /> : <Menu size={28} />}
                     </button>
@@ -69,6 +80,8 @@ const Navbar = () => {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
+                        id="mobile-navigation"
+                        aria-label="Mobile navigation"
                         className="fixed top-16 left-0 right-0 z-40 bg-[#020617] border-b border-white/10 md:hidden overflow-hidden"
                     >
                         <div className="flex flex-col p-8 gap-6 items-center">

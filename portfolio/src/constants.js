@@ -5,7 +5,7 @@ import {
 
 export const PROFILE = {
     name: "Vinit Kumar Gupta",
-    role: "FULL STACK DEVELOPER | SOFTWARE ENGINEER",
+    role: "SOFTWARE DEVELOPER | FULL STACK DEVELOPER",
     email: "officialvinit1176@gmail.com",
     phone: "+919621030649",
     location: "India",
@@ -16,8 +16,7 @@ export const PROFILE = {
     education: {
         degree: "B.Tech. in Information Technology — Honors in Full Stack Development",
         college: "KPR Institute of Engineering and Technology, Coimbatore",
-        cgpa: "8.4/10",
-        year: "2023-2027",
+        cgpa: "8.42/10",
         additional: "Higher Secondary (12th): 78% • Secondary (10th): 85%"
     }
 };
@@ -31,13 +30,13 @@ export const PLATFORMS = [
 ];
 
 export const SKILLS = [
-    { category: "Languages", items: ["Java", "JavaScript", "Python", "C/C++"], icon: Code },
-    { category: "Frontend", items: ["React.js", "Vite", "HTML", "CSS", "Tailwind CSS", "Redux Toolkit", "shadcn/Radix UI"], icon: Layout },
-    { category: "Backend", items: ["Node.js", "Express.js", "REST APIs", "Socket.IO"], icon: Server },
-    { category: "Databases", items: ["MongoDB", "MySQL", "RoomDB", "Database Engines", "Oracle", "PostgreSQL"], icon: Database },
-    { category: "Cloud & DevOps", items: ["Docker", "AWS", "Vercel", "Render", "Git", "GitHub"], icon: Layers },
-    { category: "AI/ML", items: ["Scikit-learn", "PyTorch", "LLMs", "RAG", "LangChain", "Transformers", "OpenAI APIs"], icon: Code },
-    { category: "Tools & Technologies", items: ["Cloudinary", "Firebase", "Debezium", "Apache SeaTunnel", "Google DVT", "WAL"], icon: Smartphone }
+    { category: "Languages", items: ["Java", "JavaScript", "TypeScript"], icon: Code },
+    { category: "Frontend", items: ["React.js", "HTML", "CSS", "Tailwind CSS"], icon: Layout },
+    { category: "Backend", items: ["Node.js", "Express.js", "REST APIs"], icon: Server },
+    { category: "Databases", items: ["MongoDB", "MySQL", "PostgreSQL"], icon: Database },
+    { category: "Cloud & DevOps", items: ["Docker", "AWS", "Vercel", "Render"], icon: Layers },
+    { category: "AI & LLMs", items: ["LLMs", "LangChain", "Agentic AI", "RAG", "MCP"], icon: Code },
+    { category: "Data & Machine Learning", items: ["Supervised Learning", "Unsupervised Learning", "Apache SeaTunnel", "Google DVT", "Debezium", "PostgreSQL WAL"], icon: Smartphone }
 ];
 
 export const ACHIEVEMENTS = [
@@ -55,8 +54,8 @@ export const EXPERIENCE = [
     {
         company: "Lingaasys Technologies",
         role: "Product Engineer Intern",
-        duration: "Sept 18, 2026 - Dec 01, 2026",
-        description: "Worked on a database migration platform, with the first release transferring data from Oracle DB to PostgreSQL. Worked with Apache SeaTunnel and Google DVT, and explored database engines, Debezium, and write-ahead logs (WAL).",
+        duration: "Current",
+        description: "Contributing to a database migration platform for Oracle-to-PostgreSQL data transfer. Working with Apache SeaTunnel and Google Data Validation Tool (DVT), while exploring database internals, Debezium change data capture, and PostgreSQL write-ahead logging (WAL).",
         links: [],
         tech: ["Oracle", "PostgreSQL", "Apache SeaTunnel", "Google DVT", "Debezium", "WAL"]
     }
@@ -65,29 +64,29 @@ export const EXPERIENCE = [
 export const PROJECTS = [
     {
         title: "ThoughtCamp",
-        role: "Full Stack E-Learning Platform",
-        description: "A full stack learning platform for learners and educators, with course enrollment, video lectures, reviews, and an educator dashboard.",
-        points: ["Implemented JWT authentication and Google sign-in with Firebase.", "Built course, lecture, review, and educator dashboard experiences.", "Integrated Cloudinary uploads, Redux state management, and Dockerized deployment."],
+        role: "E-learning platform",
+        description: "A platform to buy and sell courses, helping learners discover new subjects and educators earn from their courses.",
+        points: ["Learners can buy courses and learn online.", "Educators can publish and sell their courses.", "Docker images are available for the frontend and backend."],
         tech: ["React.js", "Vite", "Tailwind CSS", "Redux Toolkit", "Node.js", "Express.js", "MongoDB", "Firebase", "Cloudinary", "Docker"],
         Githublink: "https://github.com/Official-Vinit/ThoughtCamp",
-        DeploymentLink: "https://thought-camp-psi.vercel.app/"
+        DeploymentLink: "https://thoughtcamp.vinme.in"
     },
     {
-        title: "Bhindi Online",
-        role: "MERN Real-Time Chat App",
-        description: "A responsive real-time chat platform with private messaging, account security, profile updates, and image uploads.",
-        points: ["Built real-time communication with Socket.IO.", "Implemented secure JWT authentication and profile updates.", "Added Cloudinary image uploads and Dockerized full-stack setup."],
+        title: "BhindiOnline",
+        role: "Real-time chat app",
+        description: "A chat app for creating an account and sharing messages and media with friends.",
+        points: ["Create an account and chat with friends.", "Share text and media files.", "Docker images are available for the frontend and backend."],
         tech: ["React.js", "Vite", "Tailwind CSS", "Redux Toolkit", "Node.js", "Express.js", "MongoDB", "Socket.IO", "JWT", "Cloudinary", "Docker"],
         Githublink: "https://github.com/Official-Vinit/bhindiOnline",
-        DeploymentLink: "https://bhindi-online.vercel.app/login"
+        DeploymentLink: "https://bhindionline.vinme.in"
     },
     {
-        title: "CDCWork",
-        role: "Full Stack Placement Cell Management System",
-        description: "A placement management platform for students and administrators, covering job applications and multi-round campus recruitment workflows.",
-        points: ["Built student and admin dashboards with role-based authentication, job eligibility, and application tracking.", "Implemented QR/code-based attendance with real-time updates using server-sent events.", "Added calendar and events, student profiles, announcements, bulk student advancement, and email notifications."],
+        title: "Placementor",
+        role: "Placement cell management system",
+        description: "A college placement management app for live alerts, records, statistics, and recruitment activity.",
+        points: ["Manage placement information and records.", "Share live alerts and updates.", "Docker images are available for the frontend and backend."],
         tech: ["React.js", "Vite", "Tailwind CSS", "shadcn/Radix UI", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT", "Cloudinary", "Brevo API"],
         Githublink: "https://github.com/Official-Vinit/CDCWork",
-        DeploymentLink: "https://cdc-work.vercel.app/login"
+        DeploymentLink: "https://placementor.vinme.in"
     }
 ];

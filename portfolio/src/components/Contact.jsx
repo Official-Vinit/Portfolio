@@ -84,6 +84,7 @@ const Contact = () => {
                             <span className="text-sm font-medium text-slate-300">Name</span>
                             <input
                                 name="name"
+                                maxLength={120}
                                 value={form.name}
                                 onChange={handleChange}
                                 required
@@ -96,6 +97,7 @@ const Contact = () => {
                             <input
                                 name="email"
                                 type="email"
+                                maxLength={254}
                                 value={form.email}
                                 onChange={handleChange}
                                 required
@@ -109,6 +111,7 @@ const Contact = () => {
                         <span className="text-sm font-medium text-slate-300">Subject</span>
                         <input
                             name="subject"
+                                maxLength={160}
                             value={form.subject}
                             onChange={handleChange}
                             className="mt-2 w-full rounded-md border border-slate-700 bg-slate-950 px-4 py-3 text-slate-100 outline-none transition-colors focus:border-teal-400"
@@ -120,6 +123,7 @@ const Contact = () => {
                         <span className="text-sm font-medium text-slate-300">Message</span>
                         <textarea
                             name="message"
+                            maxLength={10000}
                             value={form.message}
                             onChange={handleChange}
                             required
@@ -142,7 +146,7 @@ const Contact = () => {
                         </motion.button>
 
                         {status.message && (
-                            <p className={`text-sm ${status.type === "success" ? "text-teal-400" : "text-red-400"}`}>
+                            <p role="status" aria-live="polite" className={`text-sm ${status.type === "success" ? "text-teal-400" : "text-red-400"}`}>
                                 {status.message}
                             </p>
                         )}
